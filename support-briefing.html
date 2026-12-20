@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>A Briefing | Dark Star</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f0f3f6;color:#0d2336;font:1rem/1.55 system-ui,sans-serif}.wrap{max-width:49rem;margin:auto;padding:2rem 1rem 4rem}nav{background:#102a40;color:#fff;padding:.85rem 1rem}nav span{display:block;margin:auto;max-width:47rem;font-size:.75rem;letter-spacing:.13em;text-transform:uppercase}h1{font-size:clamp(2rem,7vw,3.7rem);letter-spacing:-.04em;line-height:1.04;margin:.4em 0}.card{background:#fff;border:1px solid #c7d1d9;padding:clamp(1rem,4vw,2rem);margin:1.2rem 0}.caps{font-size:.73rem;text-transform:uppercase;letter-spacing:.12em;font-weight:750}a{color:#183a58}button,.next{display:inline-block;background:#163a56;border:1px solid #163a56;color:white;padding:.65rem .9rem;font:inherit;font-weight:700;cursor:pointer;text-decoration:none}.minor{color:#183a58;background:white}.actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}a:focus-visible,button:focus-visible{outline:3px solid #ab4b00;outline-offset:3px}dialog{max-width:min(calc(100% - 2rem),30rem);max-height:calc(100dvh - 2rem);border:0;border-top:8px solid #183a58;padding:1.25rem;color:#0d2336;overflow:auto}dialog::backdrop{background:#112538bb}.reader{display:none}#reader:target{display:block;background:#fffaed;border-color:#9d8156;font-family:Georgia,serif}#reader:target~#executive{display:none}.fine{color:#41546a;font-size:.88rem}details{margin-top:1rem}
+</style></head><body>
+<nav><span>Department of Promising Developments</span></nav>
+<main class="wrap">
+<section id="reader" class="reader card"><div class="caps">A note for the curious</div><h1>What if the message could outlive the mailbox?</h1><p>Imagine finding a piece of writing after the people who put it there have left. You can still read it. You can still answer.</p><p>I’d like to show you a small experiment in doing just that.</p></section>
+<section id="executive" class="card"><div class="caps">Executive briefing · 90-second read</div><h1>Continuity without a single owner</h1><p><strong>Decision requested:</strong> Authorize a small demonstration that a public message can still be found and read after its original publisher goes away.</p><p><strong>Success criterion:</strong> Someone outside the project can recover the same record and respond without asking the original operator for permission.</p><p><strong>Resource implication:</strong> Modest. The demonstration is smaller than this briefing makes it sound.</p></section>
+<div class="actions"><button id="review" type="button">Review the next step</button><a href="lebowski-funding.html">Choose another path</a></div>
+<noscript><p>Would you consider sending a small amount from an EVM wallet? This is a fictional prompt, not a transaction.</p><a href="funding-interruption.html">Not now. Show me one more thing.</a></noscript>
+</main>
+<dialog id="request" aria-labelledby="request-title"><div class="caps">Resource request · Pending</div><h2 id="request-title">Ready to send a little crypto?</h2><p>If you were to fund this demonstration, would you start from an EVM wallet?</p>
+<div class="actions"><button id="ready" type="button">I’d consider it</button><a class="next minor" href="funding-interruption.html">Not now. Show me one more thing.</a></div>
+<p id="feedback" class="fine" role="status">This is fiction. This page won’t connect to your wallet or ask you to sign.</p>
+<form method="dialog"><button class="minor" type="submit">Back to the briefing</button></form>
+</dialog>
+<script>
+const request = document.querySelector('#request');
+document.querySelector('#review').addEventListener('click', () => request.showModal());
+document.querySelector('#ready').addEventListener('click', () => {
+  document.querySelector('#feedback').textContent = 'Consideration duly noted. No transfer was made. There’s still one more thing you can see.';
+});
+</script>
+</body></html>

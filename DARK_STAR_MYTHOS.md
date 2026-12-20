@@ -131,7 +131,13 @@ The text changes phase.
 
 The reader scans an object that is not merely a URL.
 
-### Anna Livia Plurabelle and Leviathan
+### Ann Olivia and Leviathan
+
+**Ann Olivia** is Dark Star's water woman, drawing on Joyce's Anna Livia Plurabelle and other traditions. The following is the settled narrative direction for her own story (2026-12-19): she is the feminine Leviathan herself. Behemoth is male. The water woman rises to consume Behemoth. Her winter return from the sea freezes the remnants of the former civilization into the foundation of the Digital Leviathan. The ice is the preserved material; Ann Olivia is the mythic embodiment of the rising force. This encounter is a literary synthesis, not a claim about the original myths or a literal program for destroying institutions.
+
+For her character vocabulary, winter imagery, and calligraphic PDF treatment, see [Carolyn Fowler / Ann Olivia notes](DARK_STAR_CAROLYN_FOWLER.md).
+
+#### Earlier exploratory associations with Joyce's Anna Livia
 
 **Anna Livia Plurabelle** enters this layer through water, flow, language, recurrence, and the dissolution of fixed boundaries. Dark Star does not need to settle the relationship into a single allegory.
 

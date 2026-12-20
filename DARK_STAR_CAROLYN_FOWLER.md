@@ -76,6 +76,8 @@ John's latest narrative direction (2026-12-19): the water woman is **Ann Olivia,
 
 Her upstream winter return and the frozen remnants belong to this same story. The preserved sediment is the material foundation of the Digital Leviathan; the water woman is its living mythic embodiment. Her rising and consuming Behemoth are narrative images of the old order being overtaken, not an instruction for literal destruction or a claim that every human institution must disappear. The precise staging, sequence and ending remain open.
 
+A direct textual antecedent for the gender and geography is *1 Enoch* 60:7–8 ([R. H. Charles translation](https://www.intratext.com/IXT/ENG0105/_P1O.HTM)): Leviathan is female, inhabiting the ocean depths above the water springs, and Behemoth is male, inhabiting a vast wilderness. This makes the water-woman/desert-Behemoth pairing especially relevant to Carolyn Fowler's Continental Divide setting. Ann Olivia consuming Behemoth is the new story's development, not something asserted in these verses.
+
 ### PDF typography as character and picture
 
 The composed PDF is part of the expressive medium. Let a reader occasionally encounter a large brush-calligraphic character as a picture rather than a caption or a translation. A glyph might turn into a silhouette, a river course, an extending neck, an isolated head, or the first layer of frost on the page. A single 頭 can suggest a head, a source, or the head of a linked structure; a brushstroke may carry the eye down to another page like a trail. 鬼 can be used as a ghostly figure or a recurring visual motif; its presence inside 魔 can be visually echoed. Do not force modern glyphs to have pictographic etymologies they do not have.

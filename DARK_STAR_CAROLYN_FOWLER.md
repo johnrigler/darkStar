@@ -70,6 +70,12 @@ Ann Olivia, the river princess, returns from the sea in winter. Her return moves
 
 These are literary correspondences and possible appearances, not an assertion that all the figures are the same deity or a final cast assignment.
 
+### The water woman and the masculine Behemoth
+
+John's latest narrative direction (2026-12-19): the water woman is **Ann Olivia, the Leviathan herself**. Behemoth is male. She rises from the water to consume Behemoth, not to consume Leviathan. This establishes a concrete encounter in the Ann Olivia story, drawing from many literary and mythological sources rather than reproducing any one of them.
+
+Her upstream winter return and the frozen remnants belong to this same story. The preserved sediment is the material foundation of the Digital Leviathan; the water woman is its living mythic embodiment. Her rising and consuming Behemoth are narrative images of the old order being overtaken, not an instruction for literal destruction or a claim that every human institution must disappear. The precise staging, sequence and ending remain open.
+
 ### PDF typography as character and picture
 
 The composed PDF is part of the expressive medium. Let a reader occasionally encounter a large brush-calligraphic character as a picture rather than a caption or a translation. A glyph might turn into a silhouette, a river course, an extending neck, an isolated head, or the first layer of frost on the page. A single 頭 can suggest a head, a source, or the head of a linked structure; a brushstroke may carry the eye down to another page like a trail. 鬼 can be used as a ghostly figure or a recurring visual motif; its presence inside 魔 can be visually echoed. Do not force modern glyphs to have pictographic etymologies they do not have.

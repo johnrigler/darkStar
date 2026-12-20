@@ -52,3 +52,43 @@ The substitutions are functional:
 The goal is not to reproduce Joyce's Dublin in costume. The goal is to let the same kinds of structural forces reappear in a different physical medium.
 
 The desert is not the absence of the river. It is where the river has become invisible, directional, geological, and immense.
+
+## Ann Olivia: winter figures and the written character (2026-12-19)
+
+For the Ann Olivia work, authored under Carolyn Fowler, develop the Japanese and Chinese figures as **characters in both senses**: beings in the story and written glyphs that can themselves become illustrations. Ann Olivia is the exact name of the Dark Star figure; Joyce's Anna Livia Plurabelle is the literary precursor, not an interchangeable spelling.
+
+### The winter return
+
+Ann Olivia, the river princess, returns from the sea in winter. Her return moves upstream, with ice beginning at the surface and spreading gradually over the river. What has passed through the former civilization remains visible, imperfectly, within or beneath the frozen layers. These frozen remnants are the foundation on which the Digital Leviathan is built, not the Leviathan itself. Chisel excavates and reveals; Mogwai traverses and acts. The ice preserves the artifacts; it need not anticipate what later builders will make of them.
+
+- **雪女** (Japanese Yuki-onna; Mandarin Xuěnǚ) — the snow woman, a possible winter manifestation of Ann Olivia.
+- **青女** (Qīngnǚ) — the Chinese frost and snow goddess, described in the *Huainanzi*.
+- **洛神** (Luòshén) — the goddess of the Luo River, a river-princess counterpart.
+- **轆轤首** (Rokurokubi) — the figure with a far-extending, attached neck; a possible image of the continuous ledger trail.
+- **抜け首** (Nukekubi) / **飛頭** (Fēitóu, flying head) — detached, independently identifiable figures or artifacts. The older Chinese flying-head tradition also uses 落頭民 and 飛頭蠻; identify archaic ethnonyms as historical terms rather than applying them to present-day peoples.
+- **魔鬼** (Cantonese Mogwai) — the agency that wanders, discovers, or acts; not the same kind of figure as the Kubis.
+
+These are literary correspondences and possible appearances, not an assertion that all the figures are the same deity or a final cast assignment.
+
+### PDF typography as character and picture
+
+The composed PDF is part of the expressive medium. Let a reader occasionally encounter a large brush-calligraphic character as a picture rather than a caption or a translation. A glyph might turn into a silhouette, a river course, an extending neck, an isolated head, or the first layer of frost on the page. A single 頭 can suggest a head, a source, or the head of a linked structure; a brushstroke may carry the eye down to another page like a trail. 鬼 can be used as a ghostly figure or a recurring visual motif; its presence inside 魔 can be visually echoed. Do not force modern glyphs to have pictographic etymologies they do not have.
+
+Possible visual experiments (not final page designs):
+- A white winter page with 雪女 in generous negative space; fine, translucent sediment-like lines and partially visible inscriptions below it.
+- A continuous ink stroke extending from 轆轤首 into a series of page fragments; a detached 頭 elsewhere on the same spread.
+- A restrained vermilion seal or line that recalls the red identifying marks on the neck in Hearn's Rokuro-Kubi tale. Hearn does not identify the letters; the older Chinese account describes a red mark/thread. Any invented seal must be presented as our motif, not a transcription.
+- An occasional original calligraphic composition where a glyph and its surrounding scene are almost indistinguishable, not a repetitive glossary of labeled images.
+
+Preserve the intended reading order, composed layout, and exact text when transcribing or extracting from the PDF; use embedded CJK fonts for actual characters, and preserve the underlying Unicode and a separate labeled original art layer for calligraphic transformations. Verify the glyphs and readings in the rendered PDF before publishing. Make the pictures, writing and source trace genuinely recoverable rather than substituting decorative pseudo-Asian lettering.
+
+### Literary trails
+
+- Joyce's *The Dead*: snow covering Ireland, the Shannon, graveyards and the living and dead.
+- *Finnegans Wake* I.8, pp. 215–216: the washerwomen become a tree and a stone.
+- *Finnegans Wake* p. 213: Yellow River and Yangtze references; see Cordell D. K. Yee, [Metemsinopsychosis: Confucius and Ireland in Finnegans Wake](https://www.jstor.org/stable/40246377) (1983).
+- Lafcadio Hearn, [Kwaidan](https://www.gutenberg.org/files/1210/old/1210-h/1210-h.htm) (1904): Yuki-onna and Rokuro-kubi; [The Romance of the Milky Way](https://classic-literature.net/lafcadio-hearn-1850-1904/the-romance-of-the-milky-way-and-other-studies-stories/) (1905): snow-woman imagery including a willow. The resemblance to Joyce is a productive comparison, not proven direct influence.
+- Classical Chinese [青女](https://ctext.org/dictionary.pl?char=%E9%9D%92%E5%A5%B3&if=en) and [洛神 / 宓妃](https://www.mdpi.com/2077-1444/15/6/678).
+- Technical counterpart: [Chisel rabbit-trail design notes](https://github.com/johnrigler/chisel/blob/main/docs/CROSS_PLATFORM_IDENTITY_AND_RABBIT_TRAILS_2026-11-16.md).
+
+This is a direction for the Ann Olivia character and PDF vocabulary, not a replacement manuscript or an assertion that pages have been designed.

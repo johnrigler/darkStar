@@ -100,3 +100,35 @@ Preserve the intended reading order, composed layout, and exact text when transc
 - Technical counterpart: [Chisel rabbit-trail design notes](https://github.com/johnrigler/chisel/blob/main/docs/CROSS_PLATFORM_IDENTITY_AND_RABBIT_TRAILS_2026-11-16.md).
 
 This is a direction for the Ann Olivia character and PDF vocabulary, not a replacement manuscript or an assertion that pages have been designed.
+
+## Self-referential novel: the reading group and desert horror (2026-12-19)
+
+*Ann Olivia* is a self-referential women's novel written by Carolyn Fowler. It is both the book the external reader holds and a literary work read and discussed by a women's reading group inside the novel. Keep the embedded myth of Ann Olivia, the water woman/Leviathan rising against the male Behemoth, distinct from the contemporary frame, even when their motifs begin to overlap.
+
+### The contemporary frame
+
+Carolyn Fowler appears in the work as its author, traveling to promote her book and meeting reading groups in a recognizable contemporary author-tour / book-club setting. She is not merely an outside narrator or a mythic proxy. The fictional readers can question her, disagree with interpretations, compare sources, and form interpretations she did not anticipate. Do not turn their meetings into an explanatory lecture or give Carolyn final authority over every interpretation.
+
+Their discussions are part of the novel itself. They read the same pages, examine the calligraphic Chinese and Japanese characters, look up their readings and stories, and argue about whether a figure is a word, an image, a character, an artifact, or several at once. The outer reader can encounter the glyph on a composed PDF page before hearing competing readings of it in dialogue. The book's self-analysis is a narrative device, not an external appendix that explains everything.
+
+The women's conversations may resume the structural role of the Washers at the Ford across the Continental Divide already established in these notes. Keep their individual lives, humor, and disagreements real; do not use actual local or Indigenous cultures as shorthand for invented supernatural enemies.
+
+### The supernatural incursion
+
+In the contemporary world of the reading group, the women are attacked by supernatural creatures with zombie-like and vampire-like qualities. Their exact taxonomy, origin, relation to the embedded myth, and eventual outcome remain open. They need not be replicas of Mogwai, Rokurokubi, or Nukekubi; the visual and thematic correspondences can become apparent gradually. The threat belongs to the frame story and is not merely something the reading group discusses on the printed page.
+
+A possible recurring formal device: a mark first appears as a glyph in Carolyn's book, is discussed at a reading-group meeting, and later seems to recur in their surroundings. This is a suggested seam between the mythic text and the contemporary horror, not yet a mandated plot mechanism.
+
+### High-desert setting and seasonal atmosphere
+
+Western New Mexico is a possible setting, consistent with the existing Desert Wake / Continental Divide architecture. The environment itself supplies a supernatural atmosphere rather than serving as generic scenery.
+
+- Winter nights feel intensely cold, recalling the Snow Woman and Ann Olivia's upstream freezing.
+- In summer, the high desert sun can feel oppressive and exposed; shade and darkness feel like refuge. Describe the sensation that one feels the sun's radiation directly, as though one were a vampire, without asserting a supernatural or medical explanation for that ordinary sensation.
+- The seasonal and day/night contrasts are experiential motifs: frozen darkness, fierce daylight, sky, shadow, and a landscape that seems to change the rules by which a creature can inhabit it.
+
+The novel can move between (1) the contemporary book-club narrative, (2) the included mythic text, and (3) the readers' analysis of the text and its symbols. The supernatural attack introduces a fourth pressure: the possibility that what the women have been reading is no longer safely confined to the book.
+
+The double meaning of *character* is central: literary persons and calligraphic signs. The double meaning of *Ann Olivia* is also central: the water woman and the novel devoted to her. Preserve its composed PDF page language; characters and illustrations can cross the boundary from the embedded text to the frame without flattening the distinction between the layers.
+
+These are the user's narrative directions; the author-tour itinerary, cast identities, supernatural taxonomy and final scene order have not yet been decided.

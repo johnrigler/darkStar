@@ -21,7 +21,8 @@
       10
     );
 
-    if (!Number.isFinite(pageNumber) || pageNumber <= 1) return 0;
+    if (!Number.isFinite(pageNumber)) return Math.max(0, 1 + Math.floor((prefaceIndex - 1) / 2));
+    if (pageNumber <= 1) return 0;
 
     return Math.min(
       1 + Math.floor((pageNumber - 2) / 2),
@@ -29,10 +30,17 @@
     );
   }
 
-  let spread = spreadFromUrl();
+  // The default reading entry is the Preface, not the cover. Explicit page
+  // links and the existing spread/print controls retain their behavior.
+  const prefaceIndex = Math.max(0, book.pages.indexOf("preface.html"));
   const urlParams = new URLSearchParams(location.search);
-  let single = urlParams.get("view") === "single";
-  let selectedIndex = Math.max(0, Math.min(book.pages.length - 1, Number.parseInt(urlParams.get("page"), 10) - 1 || 0));
+  const explicitPage = Number.parseInt(urlParams.get("page"), 10);
+  let spread = spreadFromUrl();
+  let single = urlParams.get("view") === "single" ||
+    (!Number.isFinite(explicitPage) && !urlParams.has("view"));
+  let selectedIndex = Number.isFinite(explicitPage)
+    ? Math.max(0, Math.min(book.pages.length - 1, explicitPage - 1))
+    : prefaceIndex;
 
   const toolbar = document.createElement("nav");
   toolbar.id = "single-page-toolbar";
